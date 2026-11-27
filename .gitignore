@@ -1,0 +1,7 @@
+data/*.csv
+data/*.json
+data/*.parquet
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store

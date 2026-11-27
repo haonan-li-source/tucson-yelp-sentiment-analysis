@@ -1,0 +1,11 @@
+{
+  "review_rows_analyzed": 2000,
+  "eligible_customers_clustered": 134,
+  "minimum_reviews_per_customer": 2,
+  "cluster_count": 4,
+  "cluster_silhouette_score": 0.387425,
+  "baseline_cv_r2": 0.092333,
+  "sentiment_augmented_cv_r2": 0.370299,
+  "cv_r2_difference": 0.277966,
+  "privacy_note": "No review text or user identifier is written to the output."
+}
