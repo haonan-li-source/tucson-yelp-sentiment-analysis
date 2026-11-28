@@ -68,7 +68,7 @@ python analysis.py --input data/tucson_restaurants_yelp.csv --output results
 - 代码：Haonan Li 约 40%，Zhiyuan Lin 约 60%。
 - 海报写作与版式：Haonan Li 约 60%，Zhiyuan Lin 约 40%。
 
-仓库只包含汇总且已去标识化的结果。上述分工说明如实反映该课程项目的共同作者关系。
+数据整理、分析、解释与展示由两位成员协同完成；上述比例是课程提交所要求的主要责任划分，并不表示某一部分由单人独占完成。仓库只包含汇总且已去标识化的结果。
 
 ## 局限性
 

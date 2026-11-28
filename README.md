@@ -87,7 +87,7 @@ This was a two-person course project by **Haonan Li** and **Zhiyuan Lin**. The s
 - Code: Haonan Li 40%; Zhiyuan Lin 60%.
 - Poster writing and layout: Haonan Li 60%; Zhiyuan Lin 40%.
 
-All included outputs are aggregate and de-identified. The contribution statement below reflects the shared authorship of the course project.
+The project was collaborative across data preparation, analysis, interpretation, and presentation; the percentages identify the primary responsibility required by the course submission rather than exclusive ownership of each component. All included outputs are aggregate and de-identified.
 
 ## Scope and limitations
 
