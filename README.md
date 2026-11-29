@@ -82,12 +82,7 @@ The script reads `user_id` and review text only for in-memory aggregation and sc
 
 ## Team contribution
 
-This was a two-person course project by **Haonan Li** and **Zhiyuan Lin**. The submitted division-of-labor statement records approximately:
-
-- Code: Haonan Li 40%; Zhiyuan Lin 60%.
-- Poster writing and layout: Haonan Li 60%; Zhiyuan Lin 40%.
-
-The project was collaborative across data preparation, analysis, interpretation, and presentation; the percentages identify the primary responsibility required by the course submission rather than exclusive ownership of each component. All included outputs are aggregate and de-identified.
+This was a two-person course project. My primary responsibility was poster writing and layout, and I also contributed to code, data preparation, analysis, interpretation, and presentation. The original course materials preserve complete authorship. All included outputs are aggregate and de-identified.
 
 ## Scope and limitations
 

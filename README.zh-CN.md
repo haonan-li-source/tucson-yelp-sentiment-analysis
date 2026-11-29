@@ -63,12 +63,7 @@ python analysis.py --input data/tucson_restaurants_yelp.csv --output results
 
 ## 团队贡献
 
-本项目由 **Haonan Li（李昊男）** 与 **Zhiyuan Lin** 两人合作完成。原始提交材料中的分工说明为：
-
-- 代码：Haonan Li 约 40%，Zhiyuan Lin 约 60%。
-- 海报写作与版式：Haonan Li 约 60%，Zhiyuan Lin 约 40%。
-
-数据整理、分析、解释与展示由两位成员协同完成；上述比例是课程提交所要求的主要责任划分，并不表示某一部分由单人独占完成。仓库只包含汇总且已去标识化的结果。
+本项目由两人协作完成。我主要负责海报撰写与版式设计，也参与代码、数据整理、分析、解释和展示。原始课程材料保留完整作者署名；仓库只包含汇总且已去标识化的结果。
 
 ## 局限性
 
