@@ -34,6 +34,10 @@
 
 ![匿名客户聚类](results/figures/customer_clusters.png)
 
+## 项目材料
+
+- [课程项目海报（PDF）](presentation/tucson-yelp-course-poster.pdf)
+
 ## 本地运行
 
 ```bash

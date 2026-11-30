@@ -34,6 +34,10 @@ The R² comparison is descriptive predictive evidence for this subset. No hypoth
 
 ![Anonymous customer clusters](results/figures/customer_clusters.png)
 
+## Project materials
+
+- [Course poster (PDF)](presentation/tucson-yelp-course-poster.pdf)
+
 ## Run locally
 
 ```bash
