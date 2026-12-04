@@ -78,9 +78,9 @@ See [data/README.md](data/README.md) for the expected columns and privacy rules.
 └── requirements.txt
 ```
 
-## Reproducibility boundary
+## Privacy and reproducibility
 
-The source CSV is not distributed because it contains review text and user identifiers and remains subject to Yelp's terms. The code and included aggregate outputs are reproducible with the same 2,000-row course subset. A newly created Tucson subset may produce different counts, clusters, and model metrics.
+The analysis uses a 2,000-row Tucson restaurant subset derived from the Yelp Open Dataset. The code reproduces the included aggregate results with the same subset; a newly created Tucson sample may produce different counts, clusters, and model metrics. Public outputs contain only aggregate statistics and de-identified figures.
 
 The script reads `user_id` and review text only for in-memory aggregation and scoring. It never writes either field to the results directory.
 

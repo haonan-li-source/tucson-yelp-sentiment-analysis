@@ -59,9 +59,9 @@ python analysis.py --input data/tucson_restaurants_yelp.csv --output results
 
 字段要求和隐私说明见 [data/README.md](data/README.md)。
 
-## 可复现边界
+## 隐私与可复现性
 
-仓库不提供原始 CSV，因为其中包含评论文本和用户标识，并受到 Yelp 使用条款约束。使用完全相同的 2,000 行课程子集可以复现仓库中的汇总结果；如果重新构造 Tucson 子集，样本量、聚类结果和模型指标可能不同。
+分析使用从 Yelp Open Dataset 构建的 2,000 行 Tucson 餐厅子集。使用相同子集可以复现仓库中的汇总结果；如果重新构造样本，样本量、聚类结果和模型指标可能不同。公开产出只包含汇总统计和去标识化图表。
 
 脚本只在内存中读取 `user_id` 和评论文本，用于聚合和情感评分，不会将二者写入结果目录。
 
