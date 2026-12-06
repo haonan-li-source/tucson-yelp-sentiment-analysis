@@ -36,7 +36,7 @@
 
 ## 项目材料
 
-- [课程项目海报（PDF）](presentation/tucson-yelp-course-poster.pdf)
+- [课程项目海报（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/tucson-yelp-course-poster.pdf)
 
 ## 本地运行
 

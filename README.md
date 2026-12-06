@@ -36,7 +36,7 @@ The R² comparison is descriptive predictive evidence for this subset. No hypoth
 
 ## Project materials
 
-- [Course poster (PDF)](presentation/tucson-yelp-course-poster.pdf)
+- [Course poster (PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/tucson-yelp-course-poster.pdf)
 
 ## Run locally
 
